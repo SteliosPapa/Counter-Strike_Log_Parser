@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoodCrocobot", "GoodCrocobot\GoodCrocobot.csproj", "{0C6BF5FD-3C9C-4BA5-AD5C-5AE412B0A79D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoodCrocobot.Tests", "GoodCrocobot.Tests\GoodCrocobot.Tests.csproj", "{D276D598-8795-4E72-837E-8483635299C7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0C6BF5FD-3C9C-4BA5-AD5C-5AE412B0A79D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C6BF5FD-3C9C-4BA5-AD5C-5AE412B0A79D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C6BF5FD-3C9C-4BA5-AD5C-5AE412B0A79D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C6BF5FD-3C9C-4BA5-AD5C-5AE412B0A79D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D276D598-8795-4E72-837E-8483635299C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D276D598-8795-4E72-837E-8483635299C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D276D598-8795-4E72-837E-8483635299C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D276D598-8795-4E72-837E-8483635299C7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
